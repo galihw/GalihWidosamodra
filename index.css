@@ -1,6 +1,7 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background:navy;
+	background-image: linear-gradient(to right, #ff7e5f, #feb47b);
+    /*background:navy;*/
     margin:0;
     color:white;
 }
@@ -26,7 +27,8 @@ header {
 }
 
 footer {
-    background:#000000;
+    /*background:#000000;*/
+	background-image: linear-gradient(to right, #222222, #000000);
 }
 
 ul {
